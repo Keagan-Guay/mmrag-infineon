@@ -1,0 +1,11 @@
+# Pinned to the versions the reported numbers were produced with (Python 3.14, Windows, CPU only).
+torch==2.15.0
+open-clip-torch==4.2.2
+sentence-transformers==6.3.0
+easyocr==1.7.2
+pymupdf==2.2
+numpy==2.5.5
+pillow==13.0.0
+requests==2.34.2
+# optional, only for `demo --llm` (key from env GROQ_API_KEY, never in code)
+groq>=0.9

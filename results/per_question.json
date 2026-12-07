@@ -1,0 +1,842 @@
+[
+ {
+  "id": "q001",
+  "split": "tune",
+  "qtype": "text",
+  "question": "What three types of short circuit can occur in a typical motor drive application according to the 1ED21x7x application note?",
+  "gold": [
+   "1ed21x7x#p007"
+  ],
+  "A0 award: OCR+MiniLM / CLIP 50-50": 1,
+  "C4 weighted BM25/MiniLM/CLIP w=0.6/0.3/0.1 (tuned)": 1,
+  "E1 hybrid + cross-encoder re-rank (top-20)": 1
+ },
+ {
+  "id": "q002",
+  "split": "tune",
+  "qtype": "table",
+  "question": "What are the typical turn-on and turn-off propagation delays of the 1ED21x7x compared with IR2127 and IRS2127?",
+  "gold": [
+   "1ed21x7x#p005"
+  ],
+  "A0 award: OCR+MiniLM / CLIP 50-50": 1,
+  "C4 weighted BM25/MiniLM/CLIP w=0.6/0.3/0.1 (tuned)": 1,
+  "E1 hybrid + cross-encoder re-rank (top-20)": 1
+ },
+ {
+  "id": "q003",
+  "split": "tune",
+  "qtype": "table",
+  "question": "What peak output current can the 1ED21x7x drive at turn-on and turn-off?",
+  "gold": [
+   "1ed21x7x#p005"
+  ],
+  "A0 award: OCR+MiniLM / CLIP 50-50": 15,
+  "C4 weighted BM25/MiniLM/CLIP w=0.6/0.3/0.1 (tuned)": 1,
+  "E1 hybrid + cross-encoder re-rank (top-20)": 1
+ },
+ {
+  "id": "q004",
+  "split": "tune",
+  "qtype": "table",
+  "question": "In the de-sat design example with a 60 A over-current threshold and 40 mohm RDSon, what VDS of the power switch is used in slow mode and fast mode?",
+  "gold": [
+   "1ed21x7x#p012"
+  ],
+  "A0 award: OCR+MiniLM / CLIP 50-50": 89,
+  "C4 weighted BM25/MiniLM/CLIP w=0.6/0.3/0.1 (tuned)": 1,
+  "E1 hybrid + cross-encoder re-rank (top-20)": 1
+ },
+ {
+  "id": "q005",
+  "split": "tune",
+  "qtype": "figure",
+  "question": "Which figure shows the negative VS transient safe operating area of the 1ED21x7x at VCC = VBS = 15 V?",
+  "gold": [
+   "1ed21x7x#p015"
+  ],
+  "A0 award: OCR+MiniLM / CLIP 50-50": 1,
+  "C4 weighted BM25/MiniLM/CLIP w=0.6/0.3/0.1 (tuned)": 1,
+  "E1 hybrid + cross-encoder re-rank (top-20)": 1
+ },
+ {
+  "id": "q006",
+  "split": "tune",
+  "qtype": "text",
+  "question": "What pulse widths was the 1ED21x7x tested with for VCC and VBS surge voltages?",
+  "gold": [
+   "1ed21x7x#p017"
+  ],
+  "A0 award: OCR+MiniLM / CLIP 50-50": 1,
+  "C4 weighted BM25/MiniLM/CLIP w=0.6/0.3/0.1 (tuned)": 1,
+  "E1 hybrid + cross-encoder re-rank (top-20)": 1
+ },
+ {
+  "id": "q007",
+  "split": "tune",
+  "qtype": "text",
+  "question": "What are the two maximum virtual junction temperatures given for the CoolSiC MOSFET 1200 V G2 and for how long may the overload value be used?",
+  "gold": [
+   "coolsic_an2025_10#p009"
+  ],
+  "A0 award: OCR+MiniLM / CLIP 50-50": 12,
+  "C4 weighted BM25/MiniLM/CLIP w=0.6/0.3/0.1 (tuned)": 1,
+  "E1 hybrid + cross-encoder re-rank (top-20)": 1
+ },
+ {
+  "id": "q008",
+  "split": "tune",
+  "qtype": "text",
+  "question": "Why can Eoss and Qoss of a SiC MOSFET not be calculated simply as one half Coss times VDS squared?",
+  "gold": [
+   "coolsic_an2025_10#p017"
+  ],
+  "A0 award: OCR+MiniLM / CLIP 50-50": 1,
+  "C4 weighted BM25/MiniLM/CLIP w=0.6/0.3/0.1 (tuned)": 1,
+  "E1 hybrid + cross-encoder re-rank (top-20)": 1
+ },
+ {
+  "id": "q009",
+  "split": "tune",
+  "qtype": "figure",
+  "question": "Which figure defines gate charge QG, QGS(pl) and QGD with the imaginary plateau for the SiC MOSFET?",
+  "gold": [
+   "coolsic_an2025_10#p020"
+  ],
+  "A0 award: OCR+MiniLM / CLIP 50-50": 1,
+  "C4 weighted BM25/MiniLM/CLIP w=0.6/0.3/0.1 (tuned)": 1,
+  "E1 hybrid + cross-encoder re-rank (top-20)": 2
+ },
+ {
+  "id": "q010",
+  "split": "tune",
+  "qtype": "text",
+  "question": "Which five parameters determine the safe operating area of a CoolSiC MOSFET?",
+  "gold": [
+   "coolsic_an2025_10#p024"
+  ],
+  "A0 award: OCR+MiniLM / CLIP 50-50": 1,
+  "C4 weighted BM25/MiniLM/CLIP w=0.6/0.3/0.1 (tuned)": 1,
+  "E1 hybrid + cross-encoder re-rank (top-20)": 1
+ },
+ {
+  "id": "q011",
+  "split": "tune",
+  "qtype": "text",
+  "question": "How should the minimum dead time of a SiC MOSFET half-bridge be confirmed in a real system?",
+  "gold": [
+   "coolsic_an2025_10#p028"
+  ],
+  "A0 award: OCR+MiniLM / CLIP 50-50": 25,
+  "C4 weighted BM25/MiniLM/CLIP w=0.6/0.3/0.1 (tuned)": 1,
+  "E1 hybrid + cross-encoder re-rank (top-20)": 1
+ },
+ {
+  "id": "q012",
+  "split": "tune",
+  "qtype": "text",
+  "question": "How are CISS, COSS and CRSS derived from CGS, CGD and CDS for a power MOSFET?",
+  "gold": [
+   "gate_drive_mosfets#p009"
+  ],
+  "A0 award: OCR+MiniLM / CLIP 50-50": 8,
+  "C4 weighted BM25/MiniLM/CLIP w=0.6/0.3/0.1 (tuned)": 1,
+  "E1 hybrid + cross-encoder re-rank (top-20)": 1
+ },
+ {
+  "id": "q013",
+  "split": "tune",
+  "qtype": "text",
+  "question": "In the 100 kHz switcher example with 16 nC gate charge and 100 ns switching time, what gate current and gate resistor are estimated?",
+  "gold": [
+   "gate_drive_mosfets#p017"
+  ],
+  "A0 award: OCR+MiniLM / CLIP 50-50": 24,
+  "C4 weighted BM25/MiniLM/CLIP w=0.6/0.3/0.1 (tuned)": 1,
+  "E1 hybrid + cross-encoder re-rank (top-20)": 1
+ },
+ {
+  "id": "q014",
+  "split": "tune",
+  "qtype": "text",
+  "question": "What are truly differential inputs on the 1EDN7550 and 1EDN8550 gate drivers and why do they prevent false triggering?",
+  "gold": [
+   "gate_drive_mosfets#p022"
+  ],
+  "A0 award: OCR+MiniLM / CLIP 50-50": 1,
+  "C4 weighted BM25/MiniLM/CLIP w=0.6/0.3/0.1 (tuned)": 1,
+  "E1 hybrid + cross-encoder re-rank (top-20)": 1
+ },
+ {
+  "id": "q015",
+  "split": "tune",
+  "qtype": "text",
+  "question": "How do silicon-on-insulator half-bridge gate drivers avoid latch-up and what bootstrap diode resistance do they feature?",
+  "gold": [
+   "gate_drive_mosfets#p026"
+  ],
+  "A0 award: OCR+MiniLM / CLIP 50-50": 10,
+  "C4 weighted BM25/MiniLM/CLIP w=0.6/0.3/0.1 (tuned)": 1,
+  "E1 hybrid + cross-encoder re-rank (top-20)": 1
+ },
+ {
+  "id": "q016",
+  "split": "tune",
+  "qtype": "text",
+  "question": "What rating is suggested for a Zener diode connected between gate and source to clamp VGS?",
+  "gold": [
+   "gate_drive_mosfets#p006"
+  ],
+  "A0 award: OCR+MiniLM / CLIP 50-50": 14,
+  "C4 weighted BM25/MiniLM/CLIP w=0.6/0.3/0.1 (tuned)": 1,
+  "E1 hybrid + cross-encoder re-rank (top-20)": 1
+ },
+ {
+  "id": "q017",
+  "split": "tune",
+  "qtype": "table",
+  "question": "What are the maximum pulsed drain current and single-pulse avalanche energy of the IPDQ60R016CM8?",
+  "gold": [
+   "ipdq60r016cm8#p003"
+  ],
+  "A0 award: OCR+MiniLM / CLIP 50-50": 18,
+  "C4 weighted BM25/MiniLM/CLIP w=0.6/0.3/0.1 (tuned)": 1,
+  "E1 hybrid + cross-encoder re-rank (top-20)": 1
+ },
+ {
+  "id": "q018",
+  "split": "tune",
+  "qtype": "table",
+  "question": "What is the typical and maximum drain-source on-state resistance of the IPDQ60R016CM8 at 25 degrees C and at 150 degrees C?",
+  "gold": [
+   "ipdq60r016cm8#p005"
+  ],
+  "A0 award: OCR+MiniLM / CLIP 50-50": 38,
+  "C4 weighted BM25/MiniLM/CLIP w=0.6/0.3/0.1 (tuned)": 3,
+  "E1 hybrid + cross-encoder re-rank (top-20)": 7
+ },
+ {
+  "id": "q019",
+  "split": "tune",
+  "qtype": "table",
+  "question": "What is the gate threshold voltage range and the input capacitance of the IPDQ60R016CM8?",
+  "gold": [
+   "ipdq60r016cm8#p005"
+  ],
+  "A0 award: OCR+MiniLM / CLIP 50-50": 22,
+  "C4 weighted BM25/MiniLM/CLIP w=0.6/0.3/0.1 (tuned)": 1,
+  "E1 hybrid + cross-encoder re-rank (top-20)": 1
+ },
+ {
+  "id": "q020",
+  "split": "tune",
+  "qtype": "figure",
+  "question": "Show the typical output characteristics plot ID versus VDS at Tj = 25 degrees C with VGS as parameter for the IPDQ60R016CM8.",
+  "gold": [
+   "ipdq60r016cm8#p008"
+  ],
+  "A0 award: OCR+MiniLM / CLIP 50-50": 1,
+  "C4 weighted BM25/MiniLM/CLIP w=0.6/0.3/0.1 (tuned)": 1,
+  "E1 hybrid + cross-encoder re-rank (top-20)": 2
+ },
+ {
+  "id": "q021",
+  "split": "tune",
+  "qtype": "text",
+  "question": "Which revision of the IPDQ60R016CM8 datasheet updated RthJC and on what date?",
+  "gold": [
+   "ipdq60r016cm8#p014"
+  ],
+  "A0 award: OCR+MiniLM / CLIP 50-50": 57,
+  "C4 weighted BM25/MiniLM/CLIP w=0.6/0.3/0.1 (tuned)": 1,
+  "E1 hybrid + cross-encoder re-rank (top-20)": 1
+ },
+ {
+  "id": "q022",
+  "split": "tune",
+  "qtype": "text",
+  "question": "Which package does the IPDQ60R016CM8 use and which pin is the driver source?",
+  "gold": [
+   "ipdq60r016cm8#p001"
+  ],
+  "A0 award: OCR+MiniLM / CLIP 50-50": 12,
+  "C4 weighted BM25/MiniLM/CLIP w=0.6/0.3/0.1 (tuned)": 1,
+  "E1 hybrid + cross-encoder re-rank (top-20)": 1
+ },
+ {
+  "id": "q023",
+  "split": "tune",
+  "qtype": "text",
+  "question": "How many MultiCAN nodes and message objects does the XMC4700 have and what is the maximum CAN data rate?",
+  "gold": [
+   "xmc4700_datasheet#p005"
+  ],
+  "A0 award: OCR+MiniLM / CLIP 50-50": 31,
+  "C4 weighted BM25/MiniLM/CLIP w=0.6/0.3/0.1 (tuned)": 1,
+  "E1 hybrid + cross-encoder re-rank (top-20)": 1
+ },
+ {
+  "id": "q024",
+  "split": "tune",
+  "qtype": "text",
+  "question": "In the XMC4 ordering code, which letter denotes the temperature range of -40 to 125 degrees C?",
+  "gold": [
+   "xmc4700_datasheet#p006"
+  ],
+  "A0 award: OCR+MiniLM / CLIP 50-50": 11,
+  "C4 weighted BM25/MiniLM/CLIP w=0.6/0.3/0.1 (tuned)": 1,
+  "E1 hybrid + cross-encoder re-rank (top-20)": 1
+ },
+ {
+  "id": "q025",
+  "split": "tune",
+  "qtype": "table",
+  "question": "What is the SCU_IDCHIP identification register value of XMC4800 devices?",
+  "gold": [
+   "xmc4700_datasheet#p010"
+  ],
+  "A0 award: OCR+MiniLM / CLIP 50-50": 15,
+  "C4 weighted BM25/MiniLM/CLIP w=0.6/0.3/0.1 (tuned)": 1,
+  "E1 hybrid + cross-encoder re-rank (top-20)": 1
+ },
+ {
+  "id": "q026",
+  "split": "tune",
+  "qtype": "figure",
+  "question": "Which figure shows the system block diagram of the XMC4700/XMC4800 with CPU, bus matrix, memories and peripherals?",
+  "gold": [
+   "xmc4700_datasheet#p004"
+  ],
+  "A0 award: OCR+MiniLM / CLIP 50-50": 1,
+  "C4 weighted BM25/MiniLM/CLIP w=0.6/0.3/0.1 (tuned)": 1,
+  "E1 hybrid + cross-encoder re-rank (top-20)": 4
+ },
+ {
+  "id": "q027",
+  "split": "tune",
+  "qtype": "table",
+  "question": "How many ADC channels does the XMC4700-F100x2048 derivative have?",
+  "gold": [
+   "xmc4700_datasheet#p008"
+  ],
+  "A0 award: OCR+MiniLM / CLIP 50-50": 11,
+  "C4 weighted BM25/MiniLM/CLIP w=0.6/0.3/0.1 (tuned)": 1,
+  "E1 hybrid + cross-encoder re-rank (top-20)": 1
+ },
+ {
+  "id": "q028",
+  "split": "tune",
+  "qtype": "text",
+  "question": "In critical conduction mode PFC how large is the inductor current ripple compared with the average current?",
+  "gold": [
+   "pfc_ccm_boost_design_guide#p003"
+  ],
+  "A0 award: OCR+MiniLM / CLIP 50-50": 4,
+  "C4 weighted BM25/MiniLM/CLIP w=0.6/0.3/0.1 (tuned)": 1,
+  "E1 hybrid + cross-encoder re-rank (top-20)": 1
+ },
+ {
+  "id": "q029",
+  "split": "tune",
+  "qtype": "text",
+  "question": "Which MOSFET characteristics matter for a CCM boost PFC and does body diode reverse recovery matter?",
+  "gold": [
+   "pfc_ccm_boost_design_guide#p008"
+  ],
+  "A0 award: OCR+MiniLM / CLIP 50-50": 11,
+  "C4 weighted BM25/MiniLM/CLIP w=0.6/0.3/0.1 (tuned)": 5,
+  "E1 hybrid + cross-encoder re-rank (top-20)": 7
+ },
+ {
+  "id": "q030",
+  "split": "tune",
+  "qtype": "table",
+  "question": "In the PFC design example with 1200 W output and 85 V minimum line, what are the switch RMS current and conduction loss?",
+  "gold": [
+   "pfc_ccm_boost_design_guide#p012"
+  ],
+  "A0 award: OCR+MiniLM / CLIP 50-50": 12,
+  "C4 weighted BM25/MiniLM/CLIP w=0.6/0.3/0.1 (tuned)": 9,
+  "E1 hybrid + cross-encoder re-rank (top-20)": 10
+ },
+ {
+  "id": "q031",
+  "split": "tune",
+  "qtype": "text",
+  "question": "What input voltage range and efficiency does the ICE3PCS01G PFC controller support?",
+  "gold": [
+   "pfc_ccm_boost_design_guide#p017"
+  ],
+  "A0 award: OCR+MiniLM / CLIP 50-50": 3,
+  "C4 weighted BM25/MiniLM/CLIP w=0.6/0.3/0.1 (tuned)": 1,
+  "E1 hybrid + cross-encoder re-rank (top-20)": 1
+ },
+ {
+  "id": "q032",
+  "split": "tune",
+  "qtype": "figure",
+  "question": "Where is the schematic of the evaluation board for the PFC boost converter design guide?",
+  "gold": [
+   "pfc_ccm_boost_design_guide#p023"
+  ],
+  "A0 award: OCR+MiniLM / CLIP 50-50": 1,
+  "C4 weighted BM25/MiniLM/CLIP w=0.6/0.3/0.1 (tuned)": 1,
+  "E1 hybrid + cross-encoder re-rank (top-20)": 1
+ },
+ {
+  "id": "q033",
+  "split": "tune",
+  "qtype": "table",
+  "question": "What is the maximum thermal resistance junction to case RthJC in the OptiMOS datasheet explanation example?",
+  "gold": [
+   "optimos_datasheet_explanation#p012"
+  ],
+  "A0 award: OCR+MiniLM / CLIP 50-50": 19,
+  "C4 weighted BM25/MiniLM/CLIP w=0.6/0.3/0.1 (tuned)": 1,
+  "E1 hybrid + cross-encoder re-rank (top-20)": 3
+ },
+ {
+  "id": "q034",
+  "split": "tune",
+  "qtype": "figure",
+  "question": "Which figure shows the OptiMOS capacitances Ciss Coss Crss as a function of VDS at VGS = 0 V and 1 MHz?",
+  "gold": [
+   "optimos_datasheet_explanation#p020"
+  ],
+  "A0 award: OCR+MiniLM / CLIP 50-50": 16,
+  "C4 weighted BM25/MiniLM/CLIP w=0.6/0.3/0.1 (tuned)": 1,
+  "E1 hybrid + cross-encoder re-rank (top-20)": 2
+ },
+ {
+  "id": "q035",
+  "split": "tune",
+  "qtype": "text",
+  "question": "Which datasheet is used as the example in the OptiMOS power MOSFET datasheet explanation?",
+  "gold": [
+   "optimos_datasheet_explanation#p005"
+  ],
+  "A0 award: OCR+MiniLM / CLIP 50-50": 2,
+  "C4 weighted BM25/MiniLM/CLIP w=0.6/0.3/0.1 (tuned)": 7,
+  "E1 hybrid + cross-encoder re-rank (top-20)": 4
+ },
+ {
+  "id": "q036",
+  "split": "tune",
+  "qtype": "figure",
+  "question": "Show the diagram of drain current ID versus case temperature for VGS of at least 10 V in the OptiMOS datasheet explanation.",
+  "gold": [
+   "optimos_datasheet_explanation#p008"
+  ],
+  "A0 award: OCR+MiniLM / CLIP 50-50": 14,
+  "C4 weighted BM25/MiniLM/CLIP w=0.6/0.3/0.1 (tuned)": 19,
+  "E1 hybrid + cross-encoder re-rank (top-20)": 3
+ },
+ {
+  "id": "q037",
+  "split": "heldout",
+  "qtype": "text",
+  "question": "What dynamic gate-source voltage peaks are allowed for CoolSiC MOSFET M2 and for what duty cycle?",
+  "gold": [
+   "coolsic_m2_easy#p007"
+  ],
+  "A0 award: OCR+MiniLM / CLIP 50-50": 14,
+  "C4 weighted BM25/MiniLM/CLIP w=0.6/0.3/0.1 (tuned)": 1,
+  "E1 hybrid + cross-encoder re-rank (top-20)": 1
+ },
+ {
+  "id": "q038",
+  "split": "heldout",
+  "qtype": "text",
+  "question": "How much higher is the gate charge QG of the CoolSiC M2 than the M1H at VGS(on) = 18 V?",
+  "gold": [
+   "coolsic_m2_easy#p012"
+  ],
+  "A0 award: OCR+MiniLM / CLIP 50-50": 13,
+  "C4 weighted BM25/MiniLM/CLIP w=0.6/0.3/0.1 (tuned)": 1,
+  "E1 hybrid + cross-encoder re-rank (top-20)": 1
+ },
+ {
+  "id": "q039",
+  "split": "heldout",
+  "qtype": "text",
+  "question": "Which phenomena define the constant failure rate region of the bathtub curve for SiC MOSFETs?",
+  "gold": [
+   "coolsic_m2_easy#p013"
+  ],
+  "A0 award: OCR+MiniLM / CLIP 50-50": 19,
+  "C4 weighted BM25/MiniLM/CLIP w=0.6/0.3/0.1 (tuned)": 1,
+  "E1 hybrid + cross-encoder re-rank (top-20)": 1
+ },
+ {
+  "id": "q040",
+  "split": "heldout",
+  "qtype": "figure",
+  "question": "Which figure shows the influence of dead time duration on switching losses of the M2 at Tvj = 175 degrees C?",
+  "gold": [
+   "coolsic_m2_easy#p016"
+  ],
+  "A0 award: OCR+MiniLM / CLIP 50-50": 4,
+  "C4 weighted BM25/MiniLM/CLIP w=0.6/0.3/0.1 (tuned)": 1,
+  "E1 hybrid + cross-encoder re-rank (top-20)": 1
+ },
+ {
+  "id": "q041",
+  "split": "heldout",
+  "qtype": "figure",
+  "question": "Show the typical on-resistance versus junction temperature comparison of 1200 V M1H and M2 .XT.",
+  "gold": [
+   "coolsic_m2_easy#p010"
+  ],
+  "A0 award: OCR+MiniLM / CLIP 50-50": 12,
+  "C4 weighted BM25/MiniLM/CLIP w=0.6/0.3/0.1 (tuned)": 2,
+  "E1 hybrid + cross-encoder re-rank (top-20)": 1
+ },
+ {
+  "id": "q042",
+  "split": "heldout",
+  "qtype": "table",
+  "question": "What is the continuous DC drain current of the IMTA65R020M2H at 25 and 100 degrees C?",
+  "gold": [
+   "imta65r020m2h#p003"
+  ],
+  "A0 award: OCR+MiniLM / CLIP 50-50": 84,
+  "C4 weighted BM25/MiniLM/CLIP w=0.6/0.3/0.1 (tuned)": 1,
+  "E1 hybrid + cross-encoder re-rank (top-20)": 1
+ },
+ {
+  "id": "q043",
+  "split": "heldout",
+  "qtype": "table",
+  "question": "What turn-on and turn-off gate voltages are recommended for the IMTA65R020M2H?",
+  "gold": [
+   "imta65r020m2h#p005"
+  ],
+  "A0 award: OCR+MiniLM / CLIP 50-50": 4,
+  "C4 weighted BM25/MiniLM/CLIP w=0.6/0.3/0.1 (tuned)": 1,
+  "E1 hybrid + cross-encoder re-rank (top-20)": 1
+ },
+ {
+  "id": "q044",
+  "split": "heldout",
+  "qtype": "table",
+  "question": "What are the key performance parameters of the 650 V CoolSiC G2 IMTA65R020M2H such as RDS(on) and QG?",
+  "gold": [
+   "imta65r020m2h#p001"
+  ],
+  "A0 award: OCR+MiniLM / CLIP 50-50": 7,
+  "C4 weighted BM25/MiniLM/CLIP w=0.6/0.3/0.1 (tuned)": 1,
+  "E1 hybrid + cross-encoder re-rank (top-20)": 6
+ },
+ {
+  "id": "q045",
+  "split": "heldout",
+  "qtype": "text",
+  "question": "What changed in revision 2.1 of the IMTA65R020M2H datasheet?",
+  "gold": [
+   "imta65r020m2h#p017"
+  ],
+  "A0 award: OCR+MiniLM / CLIP 50-50": 24,
+  "C4 weighted BM25/MiniLM/CLIP w=0.6/0.3/0.1 (tuned)": 7,
+  "E1 hybrid + cross-encoder re-rank (top-20)": 1
+ },
+ {
+  "id": "q046",
+  "split": "heldout",
+  "qtype": "table",
+  "question": "What is the MOSFET forward recovery charge of the IMTA65R020M2H at dI/dt of 1000 A per microsecond?",
+  "gold": [
+   "imta65r020m2h#p008"
+  ],
+  "A0 award: OCR+MiniLM / CLIP 50-50": 7,
+  "C4 weighted BM25/MiniLM/CLIP w=0.6/0.3/0.1 (tuned)": 1,
+  "E1 hybrid + cross-encoder re-rank (top-20)": 1
+ },
+ {
+  "id": "q047",
+  "split": "heldout",
+  "qtype": "table",
+  "question": "Which package does the IPT012N08N5 use and what are its on-resistance and current ratings?",
+  "gold": [
+   "ipt012n08n5#p001"
+  ],
+  "A0 award: OCR+MiniLM / CLIP 50-50": 3,
+  "C4 weighted BM25/MiniLM/CLIP w=0.6/0.3/0.1 (tuned)": 2,
+  "E1 hybrid + cross-encoder re-rank (top-20)": 1
+ },
+ {
+  "id": "q048",
+  "split": "heldout",
+  "qtype": "table",
+  "question": "What are the pulsed drain current and single-pulse avalanche energy of the IPT012N08N5?",
+  "gold": [
+   "ipt012n08n5#p003"
+  ],
+  "A0 award: OCR+MiniLM / CLIP 50-50": 167,
+  "C4 weighted BM25/MiniLM/CLIP w=0.6/0.3/0.1 (tuned)": 1,
+  "E1 hybrid + cross-encoder re-rank (top-20)": 2
+ },
+ {
+  "id": "q049",
+  "split": "heldout",
+  "qtype": "table",
+  "question": "What is the gate threshold voltage range of the OptiMOS 5 80 V IPT012N08N5?",
+  "gold": [
+   "ipt012n08n5#p005"
+  ],
+  "A0 award: OCR+MiniLM / CLIP 50-50": 13,
+  "C4 weighted BM25/MiniLM/CLIP w=0.6/0.3/0.1 (tuned)": 5,
+  "E1 hybrid + cross-encoder re-rank (top-20)": 1
+ },
+ {
+  "id": "q050",
+  "split": "heldout",
+  "qtype": "figure",
+  "question": "Show the typical output and transfer characteristics diagrams of the IPT012N08N5.",
+  "gold": [
+   "ipt012n08n5#p008"
+  ],
+  "A0 award: OCR+MiniLM / CLIP 50-50": 5,
+  "C4 weighted BM25/MiniLM/CLIP w=0.6/0.3/0.1 (tuned)": 2,
+  "E1 hybrid + cross-encoder re-rank (top-20)": 2
+ },
+ {
+  "id": "q051",
+  "split": "heldout",
+  "qtype": "text",
+  "question": "In which years did Infineon release its first commercial SiC Schottky diodes and SiC MOSFETs?",
+  "gold": [
+   "ipcei_coolsic_workshop#p004"
+  ],
+  "A0 award: OCR+MiniLM / CLIP 50-50": 1,
+  "C4 weighted BM25/MiniLM/CLIP w=0.6/0.3/0.1 (tuned)": 1,
+  "E1 hybrid + cross-encoder re-rank (top-20)": 1
+ },
+ {
+  "id": "q052",
+  "split": "heldout",
+  "qtype": "text",
+  "question": "What short-circuit rating and overload junction temperature are claimed for the CoolSiC 1200 V G2 technology?",
+  "gold": [
+   "ipcei_coolsic_workshop#p009"
+  ],
+  "A0 award: OCR+MiniLM / CLIP 50-50": 4,
+  "C4 weighted BM25/MiniLM/CLIP w=0.6/0.3/0.1 (tuned)": 1,
+  "E1 hybrid + cross-encoder re-rank (top-20)": 2
+ },
+ {
+  "id": "q053",
+  "split": "heldout",
+  "qtype": "figure",
+  "question": "Which slide compares normalized RDSon versus junction temperature of CoolSiC trench against planar SiC MOSFET competitors?",
+  "gold": [
+   "ipcei_coolsic_workshop#p007"
+  ],
+  "A0 award: OCR+MiniLM / CLIP 50-50": 1,
+  "C4 weighted BM25/MiniLM/CLIP w=0.6/0.3/0.1 (tuned)": 1,
+  "E1 hybrid + cross-encoder re-rank (top-20)": 1
+ },
+ {
+  "id": "q054",
+  "split": "heldout",
+  "qtype": "figure",
+  "question": "In the half-bridge solar inverter test how much does shortening the dead time from 500 ns to 100 ns improve efficiency and temperature?",
+  "gold": [
+   "ipcei_coolsic_workshop#p016"
+  ],
+  "A0 award: OCR+MiniLM / CLIP 50-50": 1,
+  "C4 weighted BM25/MiniLM/CLIP w=0.6/0.3/0.1 (tuned)": 1,
+  "E1 hybrid + cross-encoder re-rank (top-20)": 1
+ },
+ {
+  "id": "q055",
+  "split": "heldout",
+  "qtype": "figure",
+  "question": "Show the forward-mode efficiency versus output power curves of the 800 V to 550 V 680 V and 800 V CLLC tests for G1 and G2 devices.",
+  "gold": [
+   "ipcei_coolsic_workshop#p020"
+  ],
+  "A0 award: OCR+MiniLM / CLIP 50-50": 1,
+  "C4 weighted BM25/MiniLM/CLIP w=0.6/0.3/0.1 (tuned)": 1,
+  "E1 hybrid + cross-encoder re-rank (top-20)": 1
+ },
+ {
+  "id": "q056",
+  "split": "heldout",
+  "qtype": "text",
+  "question": "What on-resistance does the CoolSiC JFET 1200 V G1 in Q-DPAK of the SSCB reference design achieve?",
+  "gold": [
+   "ipcei_coolsic_workshop#p024"
+  ],
+  "A0 award: OCR+MiniLM / CLIP 50-50": 1,
+  "C4 weighted BM25/MiniLM/CLIP w=0.6/0.3/0.1 (tuned)": 1,
+  "E1 hybrid + cross-encoder re-rank (top-20)": 1
+ },
+ {
+  "id": "q057",
+  "split": "heldout",
+  "qtype": "table",
+  "question": "In the bootstrap capacitor sizing example with VCC of 15 V, what voltage drop and capacitor value result?",
+  "gold": [
+   "monolithic_hv_gate_drivers#p006"
+  ],
+  "A0 award: OCR+MiniLM / CLIP 50-50": 2,
+  "C4 weighted BM25/MiniLM/CLIP w=0.6/0.3/0.1 (tuned)": 1,
+  "E1 hybrid + cross-encoder re-rank (top-20)": 1
+ },
+ {
+  "id": "q058",
+  "split": "heldout",
+  "qtype": "table",
+  "question": "What gate-on resistor values are chosen for the IRGP30B120K and IRG4PH30K to obtain 5 V/ns dVout/dt?",
+  "gold": [
+   "monolithic_hv_gate_drivers#p010"
+  ],
+  "A0 award: OCR+MiniLM / CLIP 50-50": 13,
+  "C4 weighted BM25/MiniLM/CLIP w=0.6/0.3/0.1 (tuned)": 2,
+  "E1 hybrid + cross-encoder re-rank (top-20)": 1
+ },
+ {
+  "id": "q059",
+  "split": "heldout",
+  "qtype": "text",
+  "question": "What event makes the VS node go below ground in a half-bridge gate driver and what is the steady-state clamp level?",
+  "gold": [
+   "monolithic_hv_gate_drivers#p015"
+  ],
+  "A0 award: OCR+MiniLM / CLIP 50-50": 6,
+  "C4 weighted BM25/MiniLM/CLIP w=0.6/0.3/0.1 (tuned)": 1,
+  "E1 hybrid + cross-encoder re-rank (top-20)": 1
+ },
+ {
+  "id": "q060",
+  "split": "heldout",
+  "qtype": "text",
+  "question": "Where should the ground plane not be placed in the PCB layout of a high-voltage gate driver?",
+  "gold": [
+   "monolithic_hv_gate_drivers#p020"
+  ],
+  "A0 award: OCR+MiniLM / CLIP 50-50": 1,
+  "C4 weighted BM25/MiniLM/CLIP w=0.6/0.3/0.1 (tuned)": 1,
+  "E1 hybrid + cross-encoder re-rank (top-20)": 1
+ },
+ {
+  "id": "q061",
+  "split": "heldout",
+  "qtype": "table",
+  "question": "What are the specifications of the 800 W PFC boost design example: input range, output voltage, switching frequency and ripple?",
+  "gold": [
+   "pfc_800w_to247_4pin#p005"
+  ],
+  "A0 award: OCR+MiniLM / CLIP 50-50": 37,
+  "C4 weighted BM25/MiniLM/CLIP w=0.6/0.3/0.1 (tuned)": 1,
+  "E1 hybrid + cross-encoder re-rank (top-20)": 4
+ },
+ {
+  "id": "q062",
+  "split": "heldout",
+  "qtype": "figure",
+  "question": "Which figure shows the simplified MOSFET turn-on and turn-off waveform with gate charge regions in the TO-247 4pin PFC note?",
+  "gold": [
+   "pfc_800w_to247_4pin#p009"
+  ],
+  "A0 award: OCR+MiniLM / CLIP 50-50": 7,
+  "C4 weighted BM25/MiniLM/CLIP w=0.6/0.3/0.1 (tuned)": 1,
+  "E1 hybrid + cross-encoder re-rank (top-20)": 4
+ },
+ {
+  "id": "q063",
+  "split": "heldout",
+  "qtype": "figure",
+  "question": "Show the detailed schematic of the TO-247 4pin driving circuit with a non-isolated driver.",
+  "gold": [
+   "pfc_800w_to247_4pin#p014"
+  ],
+  "A0 award: OCR+MiniLM / CLIP 50-50": 5,
+  "C4 weighted BM25/MiniLM/CLIP w=0.6/0.3/0.1 (tuned)": 2,
+  "E1 hybrid + cross-encoder re-rank (top-20)": 1
+ },
+ {
+  "id": "q064",
+  "split": "heldout",
+  "qtype": "text",
+  "question": "Why must the current measurement loop be kept small when measuring switching waveforms?",
+  "gold": [
+   "pfc_800w_to247_4pin#p024"
+  ],
+  "A0 award: OCR+MiniLM / CLIP 50-50": 12,
+  "C4 weighted BM25/MiniLM/CLIP w=0.6/0.3/0.1 (tuned)": 1,
+  "E1 hybrid + cross-encoder re-rank (top-20)": 1
+ },
+ {
+  "id": "q065",
+  "split": "heldout",
+  "qtype": "text",
+  "question": "How many PCB layers does the 800 W PFC reference design with the 600 V CoolMOS C7 TO-247 4pin use?",
+  "gold": [
+   "pfc_800w_to247_4pin#p001"
+  ],
+  "A0 award: OCR+MiniLM / CLIP 50-50": 14,
+  "C4 weighted BM25/MiniLM/CLIP w=0.6/0.3/0.1 (tuned)": 2,
+  "E1 hybrid + cross-encoder re-rank (top-20)": 1
+ },
+ {
+  "id": "q066",
+  "split": "heldout",
+  "qtype": "text",
+  "question": "What is the lowest RDS(on) of the 600 V CoolMOS C7 Gold in TOLL and what range will be available?",
+  "gold": [
+   "toll_c7_gold_600v#p005"
+  ],
+  "A0 award: OCR+MiniLM / CLIP 50-50": 4,
+  "C4 weighted BM25/MiniLM/CLIP w=0.6/0.3/0.1 (tuned)": 1,
+  "E1 hybrid + cross-encoder re-rank (top-20)": 1
+ },
+ {
+  "id": "q067",
+  "split": "heldout",
+  "qtype": "figure",
+  "question": "Show the gate charge comparison for 102 mohm and 125 mohm devices.",
+  "gold": [
+   "toll_c7_gold_600v#p005"
+  ],
+  "A0 award: OCR+MiniLM / CLIP 50-50": 1,
+  "C4 weighted BM25/MiniLM/CLIP w=0.6/0.3/0.1 (tuned)": 1,
+  "E1 hybrid + cross-encoder re-rank (top-20)": 1
+ },
+ {
+  "id": "q068",
+  "split": "heldout",
+  "qtype": "text",
+  "question": "Which moisture sensitivity level does the G7 technology in TOLL support?",
+  "gold": [
+   "toll_c7_gold_600v#p018"
+  ],
+  "A0 award: OCR+MiniLM / CLIP 50-50": 99,
+  "C4 weighted BM25/MiniLM/CLIP w=0.6/0.3/0.1 (tuned)": 3,
+  "E1 hybrid + cross-encoder re-rank (top-20)": 1
+ },
+ {
+  "id": "q069",
+  "split": "heldout",
+  "qtype": "text",
+  "question": "Which via layout of the TOLL daughter board is made for best thermal performance?",
+  "gold": [
+   "toll_c7_gold_600v#p026"
+  ],
+  "A0 award: OCR+MiniLM / CLIP 50-50": 1,
+  "C4 weighted BM25/MiniLM/CLIP w=0.6/0.3/0.1 (tuned)": 1,
+  "E1 hybrid + cross-encoder re-rank (top-20)": 1
+ },
+ {
+  "id": "q070",
+  "split": "heldout",
+  "qtype": "text",
+  "question": "Why are only Eoss losses considered in the capacitive switching loss chart for hard switching with TOLL?",
+  "gold": [
+   "toll_c7_gold_600v#p010"
+  ],
+  "A0 award: OCR+MiniLM / CLIP 50-50": 2,
+  "C4 weighted BM25/MiniLM/CLIP w=0.6/0.3/0.1 (tuned)": 1,
+  "E1 hybrid + cross-encoder re-rank (top-20)": 1
+ }
+]

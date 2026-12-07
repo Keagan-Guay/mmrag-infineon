@@ -19,3 +19,8 @@ uploads/
 *.wav
 Pokemon_Images/
 Pokemon_music/
+
+# extensions: downloaded corpus, caches, local env
+benchmark/pdfs/
+.cache/
+.pytest_cache/

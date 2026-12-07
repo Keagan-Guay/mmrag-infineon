@@ -1,0 +1,118 @@
+{
+  "note": "All documents are public Infineon PDFs downloadable without login. They are (c) Infineon Technologies AG, are NOT redistributed in this repository, and are used only to measure retrieval. The hash pins the exact bytes evaluated (retrieved 2026-12-07); Infineon may publish newer revisions, in which case `python project.py fetch` reports a hash mismatch and the page-level ground truth may no longer apply.",
+  "retrieved": "2026-12-07",
+  "documents": [
+    {
+      "id": "optimos_datasheet_explanation",
+      "title": "Infineon OptiMOS power MOSFET datasheet explanation",
+      "kind": "application note",
+      "url": "https://www.infineon.com/assets/row/public/documents/24/42/infineon-mosfet-optimos-datasheet-explanation-applicationnote-en.pdf",
+      "sha256": "6360bc45beedbc2ef24aff677ce5100253d577f75c57e26ece1682cf3e73f352",
+      "max_pages": 30
+    },
+    {
+      "id": "ipdq60r016cm8",
+      "title": "IPDQ60R016CM8 600 V CoolMOS CM8 datasheet",
+      "kind": "datasheet",
+      "url": "https://www.infineon.com/dgdl/Infineon-IPDQ60R016CM8-DataSheet-v02_01-EN.pdf?fileId=8ac78c8c8d2fe47b018d8ddc71980940",
+      "sha256": "d867fa7c0f05cdd791bd8178152367531a4f9cb70f149f1fc9ac434824a0143e",
+      "max_pages": 30
+    },
+    {
+      "id": "gate_drive_mosfets",
+      "title": "Gate drive for power MOSFETs in switching applications",
+      "kind": "application note",
+      "url": "https://www.infineon.com/assets/row/public/documents/24/42/infineon-gate-drive-for-power-mosfets-in-switchtin-applications-applicationnotes-en.pdf",
+      "sha256": "63052c634e81ae409d0218234c4c3f83b705aa6ad6091511cc0bd140b4be0b0c",
+      "max_pages": 30
+    },
+    {
+      "id": "1ed21x7x",
+      "title": "1ED21x7x gate driver family application note",
+      "kind": "application note",
+      "url": "https://www.infineon.com/assets/row/public/documents/24/42/infineon-1ed21x7x-family-applicationnotes-en.pdf",
+      "sha256": "45fc4aac951bcfd7116fa546654b16ec5c9da16dfb44386a8412c7463550fc4e",
+      "max_pages": 30
+    },
+    {
+      "id": "monolithic_hv_gate_drivers",
+      "title": "Using monolithic high-voltage gate drivers",
+      "kind": "application note",
+      "url": "https://www.infineon.com/assets/row/public/documents/24/42/infineon-using-monolithic-high-voltage-gate-drivers-applicationnotes-en.pdf",
+      "sha256": "a7971c81616799dd89323ba70a7e53c7e0e31b9e2bdafa306d474c85dae3c7e4",
+      "max_pages": 30
+    },
+    {
+      "id": "xmc4700_datasheet",
+      "title": "XMC4700/XMC4800 microcontroller datasheet",
+      "kind": "datasheet",
+      "url": "https://www.infineon.com/assets/row/public/documents/30/49/infineon-xmc4700-xmc4800-datasheet-en.pdf",
+      "sha256": "9e9d06a3e2ee9ba595138f23a50ad692a7e8e0c817f0c742e8b64aee36957ebd",
+      "max_pages": 30
+    },
+    {
+      "id": "imta65r020m2h",
+      "title": "IMTA65R020M2H CoolSiC 650 V G2 MOSFET datasheet",
+      "kind": "datasheet",
+      "url": "https://www.infineon.com/assets/row/public/documents/24/49/infineon-imta65r020m2h-datasheet-en.pdf",
+      "sha256": "cd6ccdf89bb9760927654a9773577eedede73a8a032d8afc00c5c2235ef2851e",
+      "max_pages": 30
+    },
+    {
+      "id": "coolsic_an2025_10",
+      "title": "Understanding and interpreting the CoolSiC MOSFET 1200 V datasheet (AN2025-10)",
+      "kind": "application note",
+      "url": "https://www.infineon.com/assets/row/public/documents/60/42/infineon-an2025-10-understanding-and-interpreting-the-coolsic-mosfet-1200v-datasheet-applicationnotes-en.pdf",
+      "sha256": "273cd104f63f31b5f3188eee0f55a772caca69a399cacb6e499cec37afff32a6",
+      "max_pages": 30
+    },
+    {
+      "id": "coolsic_m2_easy",
+      "title": "CoolSiC MOSFET M2 in Easy modules (AN-2025-02)",
+      "kind": "application note",
+      "url": "https://www.infineon.com/assets/row/public/documents/24/42/infineon-an-2025-02-coolsic-mosfet-m2-in-easy-modules-applicationnotes-en.pdf",
+      "sha256": "b5cf300714815832acfbc693d3d9128b4e5561d3334530aea29aad3d90d725d8",
+      "max_pages": 30
+    },
+    {
+      "id": "ipcei_coolsic_workshop",
+      "title": "IPCEI workshop: CoolSiC 1200 V SiC MOSFETs (slides)",
+      "kind": "slide deck",
+      "url": "https://www.infineon.com/assets/row/public/documents/regions/austria/ipcei-workshop-coolsic-1200v-sic-mosfets.pdf",
+      "sha256": "e334549487ec5b931e9acd554e158602ea87967b0dc54de3d739d6c3591cbb30",
+      "max_pages": 30
+    },
+    {
+      "id": "pfc_ccm_boost_design_guide",
+      "title": "PFC CCM boost converter design guide",
+      "kind": "application note",
+      "url": "https://www.infineon.com/assets/row/public/documents/24/42/infineon-applicationnote-pfcccmboostconverterdesignguide-applicationnotes-en.pdf",
+      "sha256": "801abaf12ccf7aa01de84dd8f5a6bae9eaf5e25c193f0d310d139f4725c2bea9",
+      "max_pages": 30
+    },
+    {
+      "id": "pfc_800w_to247_4pin",
+      "title": "800 W PFC boost converter using TO-247 4-pin MOSFET",
+      "kind": "application note",
+      "url": "https://www.infineon.com/assets/row/public/documents/24/42/infineon-applicationnote-practical-design-and-evaluation-of-an-800w-pfc-boost-converter-using-to247-4pin-mosfet.pdf-applicationnotes-en.pdf",
+      "sha256": "bb6353c066004357483b1ea53cda294ab335cb7add24595a7544ea312411c098",
+      "max_pages": 30
+    },
+    {
+      "id": "toll_c7_gold_600v",
+      "title": "600 V CoolMOS C7 Gold in TOLL package application note",
+      "kind": "application note",
+      "url": "https://www.infineon.com/assets/row/public/documents/24/42/infineon-applicationnote-600v-coolmos-c7-gold-toll-applicationnotes-en.pdf",
+      "sha256": "7ce74d302d3caf9216253070963a318de1b83c29f0c17cbf383b129d0c828b0d",
+      "max_pages": 30
+    },
+    {
+      "id": "ipt012n08n5",
+      "title": "IPT012N08N5 OptiMOS 5 80 V datasheet",
+      "kind": "datasheet",
+      "url": "https://www.infineon.com/assets/row/public/documents/24/49/infineon-ipt012n08n5-datasheet-en.pdf",
+      "sha256": "532a0c79d0319e5f95276cfb9e856666e0751098846a9b76b53993255719a75e",
+      "max_pages": 30
+    }
+  ]
+}
